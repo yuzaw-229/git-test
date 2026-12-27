@@ -9,3 +9,6 @@ git revert commit_id
 
 Git Branch 
 
+
+
+git merge 
