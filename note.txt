@@ -3,3 +3,9 @@ git add .
 git commit -m "message"
 git remote add origin repo_link 
 git push -u origin main
+
+history => git log --oneline
+git revert commit_id
+
+Git Branch 
+
