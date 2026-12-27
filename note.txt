@@ -9,3 +9,7 @@ git revert commit_id
 
 Git Branch 
 
+login / register / admin dashboard / home page
+
+branch create => git branch branch_name
+watch branches => git branch 
