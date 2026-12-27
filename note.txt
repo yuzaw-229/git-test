@@ -13,3 +13,11 @@ login / register / admin dashboard / home page
 
 branch create => git branch branch_name
 watch branches => git branch 
+change branch => git switch / checkout branch_name
+create & change branch => git checkout -b branch_name // git switch -c branch_name
+
+
+push / pull / clone
+
+pull ( want to be update) => git pull origin main 
+clone => 
