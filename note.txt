@@ -19,5 +19,6 @@ create & change branch => git checkout -b branch_name // git switch -c branch_na
 
 push / pull / clone
 
+push => git push -u origin main
+clone => git clone repo_link 
 pull ( want to be update) => git pull origin main 
-clone => 
